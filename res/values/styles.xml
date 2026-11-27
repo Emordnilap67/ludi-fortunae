@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="lf_bg">#FF0A0612</color>
+    <style name="AppTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/lf_bg</item>
+        <item name="android:colorBackground">@color/lf_bg</item>
+        <item name="android:statusBarColor">@color/lf_bg</item>
+        <item name="android:navigationBarColor">@color/lf_bg</item>
+        <item name="android:colorAccent">#FFAF87FF</item>
+    </style>
+</resources>
