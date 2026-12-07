@@ -15,6 +15,7 @@ Alright, so here's the deal. CaseOh wears a different colour hoodie pretty much 
 - **A reminder** - "Log CaseOh's hoodie" once a stream day, right after he goes live (pick when, or turn it off). It follows his stream time, so daylight saving doesn't mess it up
 - **Twitch** - with your own Twitch keys it can show when he's live and his past broadcasts. You type the keys into the app once; they stay on your phone
 - **Geometry Dash** - your vault codes, by vault: copy a code, mark it redeemed, add new ones
+- **Swipe between the pages** - swipe left for Geometry Dash, right to go back to CaseOh
 
 ## Your files
 
